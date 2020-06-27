@@ -31,3 +31,7 @@ You will have many little entries - trust me ;)
 Big, Short, Fat, Slim. You will know it ;)
 
 ![measurement](https://github.com/mikebarkmin/baby-tracker/raw/master/.github/measurement.png)
+
+## Dark Mode
+
+![dark mode](https://github.com/mikebarkmin/baby-tracker/raw/master/.github/darkmode.png)
